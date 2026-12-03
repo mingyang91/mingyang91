@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ming Yang's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 73, Total Commits  (last year) : 5800, Total PRs: 491, Total PRs Merged: 450, Merged PRs Percentage: 91.65, Total PRs Reviewed: 33, Total Issues: 351, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 22</desc>
+        <desc id="descId">Total Stars Earned: 73, Total Commits  (last year) : 5846, Total PRs: 491, Total PRs Merged: 450, Merged PRs Percentage: 91.65, Total PRs Reviewed: 33, Total Issues: 351, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.43518842596774;
+        stroke-dashoffset: 35.43518790544994;
       }
     }
   
