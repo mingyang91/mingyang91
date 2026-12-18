@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ming Yang's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 73, Total Commits  (last year) : 5948, Total PRs: 538, Total PRs Merged: 496, Merged PRs Percentage: 92.19, Total PRs Reviewed: 34, Total Issues: 351, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 73, Total Commits  (last year) : 5951, Total PRs: 541, Total PRs Merged: 497, Merged PRs Percentage: 91.87, Total PRs Reviewed: 34, Total Issues: 351, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.40184029227614;
+        stroke-dashoffset: 35.4003643096215;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >5.9k</text>
+      >6k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >538</text>
+      >541</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >496</text>
+      >497</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >92.19 %</text>
+      >91.87 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
